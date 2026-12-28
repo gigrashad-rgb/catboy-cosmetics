@@ -2,11 +2,15 @@
   "names": {
     "187fe80e-ffa6-40c7-83e4-9cc83c355062": {
       "ign": "wZxxd",
-      "name": {"text":"","extra":[{"text":"w","color":"#002AFF","bold":true},{"text":"Z","color":"#4020BF","bold":true},{"text":"x","color":"#801580","bold":true},{"text":"x","color":"#BF0B40","bold":true},{"text":"D","color":"#FF0000","bold":true}]}]}
+      "name": {"text":"","extra":[{"text":"w","color":"#002AFF","bold":true},{"text":"Z","color":"#4020BF","bold":true},{"text":"x","color":"#801580","bold":true},{"text":"x","color":"#BF0B40","bold":true},{"text":"D","color":"#FF0000","bold":true}]}
     },
     "9eba8a7e-8e02-4126-a3bc-acf69fbfe5a3": {
       "ign": "cddn",
       "name": {"text":"","extra":[{"text":"c","color":"#ff0fcb","bold":true},{"text":"d","color":"#ff0fcb","bold":true},{"text":"d","color":"#ff0fcb","bold":true},{"text":"n","color":"#ff0fcb","bold":true}]}
+    },
+    "e9eafdb2-7931-4797-b32e-95fa5e93c59d": {
+      "ign": "FormuleUn",
+      "name": {"text":"","extra":[{"text":"C","color":"#5c342d","bold":true},{"text":"h","color":"#5c342d","bold":true},{"text":"o","color":"#5c342d","bold":true},{"text":"c","color":"#5c342d","bold":true},{"text":"o","color":"#5c342d","bold":true},{"text":"K","color":"#5c342d","bold":true},{"text":"a","color":"#5c342d","bold":true},{"text":"r","color":"#5c342d","bold":true},{"text":"t","color":"#5c342d","bold":true}]}
     }
   }
 }
