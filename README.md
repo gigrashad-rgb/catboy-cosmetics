@@ -25,6 +25,6 @@ Tous les joueurs qui ont le mod voient ces noms : dans le chat, le tab, au-dessu
 
 - La clé est l'UUID du compte Minecraft (avec les tirets). Si le joueur change de pseudo, le mod le retrouve dans le tab grâce à l'UUID.
 - `ign` : son pseudo Minecraft actuel.
-- `name` : le nom affiché à la place. Les codes couleur `&` marchent (`&d`, `&l`, ...).
+- `name` : le nom affiché à la place. Soit un texte avec les codes couleur `&` (`&d`, `&l`, ...), soit un texte Minecraft en JSON comme `{"text":"","extra":[{"text":"c","color":"#ff0fcb","bold":true}]}` (couleurs hex lettre par lettre).
 - `gradient` (optionnel) : au moins 2 couleurs hex, en dégradé sur le nom.
 - `bold` (optionnel) : en gras.
