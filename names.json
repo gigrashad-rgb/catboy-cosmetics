@@ -1,3 +1,12 @@
 {
-  "names": {}
+  "names": {
+    "187fe80e-ffa6-40c7-83e4-9cc83c355062": {
+      "ign": "wZxxd",
+      "name": {"text":"","extra":[{"text":"W","color":"#fa0000"},{"text":"z","color":"#fa0000"},{"text":"x","color":"#fa0000"},{"text":"x","color":"#fa0000"},{"text":"d","color":"#fa0000"}]}
+    },
+    "9eba8a7e-8e02-4126-a3bc-acf69fbfe5a3": {
+      "ign": "cddn",
+      "name": {"text":"","extra":[{"text":"c","color":"#ff0fcb","bold":true},{"text":"d","color":"#ff0fcb","bold":true},{"text":"d","color":"#ff0fcb","bold":true},{"text":"n","color":"#ff0fcb","bold":true}]}
+    }
+  }
 }
